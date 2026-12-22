@@ -788,7 +788,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
         <a href="#reserver" class="btn" data-cta>Réserver ma place<span class="btn-ic"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         <span class="btn-note g"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Satisfait ou remboursé à la fin du bootcamp</span>
       </div>
-      <div class="seats hero-in" data-seats>12&nbsp;places maximum</div>
+      <div class="seats hero-in" data-seats>Il reste 5&nbsp;places sur 12</div>
     </div>
     <div class="hero-stage hero-in">
       <div class="viz hero-viz" data-viz="hero" data-stage="0" aria-hidden="true">
@@ -1093,7 +1093,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
 
     <div class="prog-cta cta-block rv">
       <a href="#reserver" class="btn" data-cta>Réserver ma place<span class="btn-ic"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-      <div class="seats" data-seats>12&nbsp;places maximum</div>
+      <div class="seats" data-seats>Il reste 5&nbsp;places sur 12</div>
     </div>
   </div>
 </section>
@@ -1191,7 +1191,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
           <li><span class="stack-l"><span class="li-ic" aria-hidden="true"><svg class="i"><use href="#i-check"/></svg></span><span><span class="stack-t">La Bibliothèque de process</span><span class="stack-d">Des process prêts à adapter : documents, veille, notes de réflexion, comptes rendus.</span></span></span></li>
         </ul>
         <div class="price-cta">
-          <div class="seats" data-seats>12&nbsp;places maximum</div>
+          <div class="seats" data-seats>Il reste 5&nbsp;places sur 12</div>
           <a href="#reserver" class="btn" data-cta>Réserver ma place<span class="btn-ic"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         </div>
       </div>
@@ -1218,7 +1218,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
         <li><b>2</b><span><strong>Je vous recontacte</strong>Personnellement, par e-mail, pour faire le point sur votre activité et répondre à vos questions.</span></li>
         <li><b>3</b><span><strong>Votre place est réservée</strong>Vous recevez toutes les informations pour bien démarrer le 25&nbsp;janvier.</span></li>
       </ol>
-      <div class="seats rv" data-seats>12&nbsp;places maximum</div>
+      <div class="seats rv" data-seats>Il reste 5&nbsp;places sur 12</div>
       <p class="how-contact rv">Vous préférez écrire directement ? <a href="mailto:djouzar@penseria.fr">djouzar@penseria.fr</a><a data-linkedin hidden target="_blank" rel="noopener"> ou sur LinkedIn</a>.</p>
     </div>
     <div class="book-cal bezel rv">
@@ -1304,7 +1304,7 @@ Votre nom</textarea>
             <p class="lead">Dans 4&nbsp;semaines, vous avez un système qui travaille comme vous, connaît vos projets, et que vous savez faire évoluer sans moi. Ou vous êtes remboursé.</p>
             <div class="cta-block">
               <a href="#reserver" class="btn" data-cta>Réserver ma place<span class="btn-ic"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-              <div class="seats" data-seats>12&nbsp;places maximum</div>
+              <div class="seats" data-seats>Il reste 5&nbsp;places sur 12</div>
             </div>
             <p class="btn-note">Lancement le 25&nbsp;janvier · Bootcamp dès le 1er&nbsp;février · 850&nbsp;€ TTC</p>
           </div>
@@ -1336,7 +1336,7 @@ Votre nom</textarea>
   $$('[data-linkedin]').forEach(function(a){ if(LINKEDIN_URL){ a.href = LINKEDIN_URL; a.hidden = false; } });
 
   // Places restantes : à mettre à jour ici, une seule fois pour toute la page
-  var SEATS = { total: 12, left: 12 };
+  var SEATS = { total: 12, left: 5 };
   $$('[data-seats]').forEach(function(el){
     var taken = SEATS.total - SEATS.left, html = '<span class="seats-bricks" aria-hidden="true">';
     for(var i = 0; i < SEATS.total; i++) html += '<i' + (i < taken ? ' class="taken"' : '') + '></i>';
