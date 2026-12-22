@@ -734,8 +734,9 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
   .trainer-visual{padding-bottom:0}
   .trainer-stats{position:relative;right:auto;width:auto;margin:-64px 12px 0}
   .legend{margin-top:-36px}
-  .legend-tabs button{padding:8px 8px 9px}
-  .legend-tabs button span{font-size:.8rem}
+  .legend-tabs{grid-template-columns:repeat(4,auto);gap:2px}
+  .legend-tabs button{padding:8px 6px 9px}
+  .legend-tabs button span{font-size:.76rem}
   .legend-tabs button small{font-size:.58rem;letter-spacing:.06em;white-space:nowrap}
   .live-total{margin-top:-28px}
   .reel figure:nth-child(even){margin-top:22px}
@@ -828,8 +829,8 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
       <div class="legend glass blur">
         <div class="legend-tabs" role="group" aria-label="Les quatre étapes de votre système">
           <button type="button" data-go="1" aria-pressed="false"><small>Semaine 1</small><span>Empreinte</span></button>
-          <button type="button" data-go="2" aria-pressed="false"><small>Semaine 2</small><span>Connecteurs</span></button>
-          <button type="button" data-go="3" aria-pressed="false"><small>Semaine 3</small><span>Skills</span></button>
+          <button type="button" data-go="2" aria-pressed="false"><small>Semaine 2</small><span>Connexion</span></button>
+          <button type="button" data-go="3" aria-pressed="false"><small>Semaine 3</small><span>Amplification</span></button>
           <button type="button" data-go="4" aria-pressed="false"><small>Semaine 4</small><span>Autonomie</span></button>
         </div>
         <p class="legend-text" id="legend-text" aria-live="polite">Votre système se construit en quatre étapes, brique par brique.</p>
@@ -1060,8 +1061,8 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
           <div class="viz-fallback"><span class="glass"><svg class="i"><use href="#i-fp"/></svg></span></div>
           <canvas></canvas>
           <div class="hud glass blur">
-            <span class="hud-step" id="hud-step">Étape 1 sur 4 · L'ancrage</span>
-            <span class="hud-name" id="hud-name">Votre empreinte</span>
+            <span class="hud-step" id="hud-step">Étape 1 sur 4</span>
+            <span class="hud-name" id="hud-name">L'empreinte</span>
             <span class="hud-sub" id="hud-sub">Votre voix, votre contexte et vos projets deviennent les fondations.</span>
             <div class="hud-bar"><i class="on"></i><i></i><i></i><i></i></div>
           </div>
@@ -1070,7 +1071,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
       <ol class="steps">
         <li class="step is-active" data-stage="1">
           <div class="step-card glass">
-            <span class="step-stage"><b>Les fondations</b> · Semaine du 25&nbsp;janvier</span>
+            <span class="step-stage"><b>Avant de commencer</b> · Semaine du 25&nbsp;janvier</span>
             <h3>Le préambule</h3>
             <span class="tag">Comprendre l'IA et apprendre à lui parler</span>
             <p>Dix vidéos courtes, environ une heure, et une demi-heure de pratique dans l'outil que vous utilisez déjà. Tout le monde démarre au même niveau.</p>
@@ -1086,8 +1087,8 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
         </li>
         <li class="step" data-stage="1">
           <div class="step-card glass">
-            <span class="step-stage"><b>Votre empreinte</b> · Semaine 1, dès le 1er&nbsp;février</span>
-            <h3>L'Ancrage</h3>
+            <span class="step-stage"><b>Semaine 1</b> · Dès le 1er&nbsp;février</span>
+            <h3>L'Empreinte</h3>
             <span class="tag">L'IA vous connaît</span>
             <p>On rassemble dans un seul dossier ce qui fait que votre travail est le vôtre : votre façon d'écrire, votre métier, ce sur quoi vous avancez en ce moment.</p>
             <ul class="seq">
@@ -1102,7 +1103,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
         </li>
         <li class="step" data-stage="2">
           <div class="step-card glass">
-            <span class="step-stage"><b>Les connecteurs</b> · Semaine 2</span>
+            <span class="step-stage"><b>Semaine 2</b> · Dès le 8&nbsp;février</span>
             <h3>La Connexion</h3>
             <span class="tag">L'IA accède à vos outils</span>
             <p>On fait le tour de chaque fonction, puis on branche vos outils du quotidien, en gardant une règle : l'IA prépare, vous relisez, vous envoyez.</p>
@@ -1118,7 +1119,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
         </li>
         <li class="step" data-stage="3">
           <div class="step-card glass">
-            <span class="step-stage"><b>Les skills</b> · Semaine 3</span>
+            <span class="step-stage"><b>Semaine 3</b> · Dès le 15&nbsp;février</span>
             <h3>L'Amplification</h3>
             <span class="tag">L'IA applique vos méthodes</span>
             <p>On cartographie votre quotidien, on met des mots sur votre façon de faire, et on la transforme en skills : une tâche expliquée une fois, refaite à volonté.</p>
@@ -1134,7 +1135,7 @@ details[open]>summary .plus{transform:rotate(45deg);background:var(--accent);col
         </li>
         <li class="step" data-stage="4">
           <div class="step-card glass">
-            <span class="step-stage"><b>Le système autonome</b> · Semaine 4</span>
+            <span class="step-stage"><b>Semaine 4</b> · Dès le 22&nbsp;février</span>
             <h3>L'Autonomie</h3>
             <span class="tag">Vous avancez sans moi</span>
             <p>Vous choisissez une ambition, un process que vous faites chaque jour ou chaque semaine, et vous la réalisez de bout en bout avec tout ce que vous avez construit.</p>
@@ -1411,10 +1412,10 @@ Votre nom</textarea>
 
   // Les quatre étapes du système, partagées par le hero et le programme
   var STAGES = [
-    { week: "L'ancrage", name: 'Votre empreinte', text: 'Votre voix, votre contexte et vos projets deviennent les fondations.' },
-    { week: 'La connexion', name: 'Les connecteurs', text: 'Mails, documents, agenda, dossiers : vos outils se branchent sur votre empreinte.' },
-    { week: "L'amplification", name: 'Les skills', text: "Vos méthodes deviennent des skills : l'IA travaille à votre façon." },
-    { week: "L'autonomie", name: 'Le système autonome', text: 'Des agents tournent seuls, dans votre style. Vous gardez le jugement.' }
+    { name: "L'empreinte", text: 'Votre voix, votre contexte et vos projets deviennent les fondations.' },
+    { name: 'La connexion', text: "Vous maîtrisez chaque fonction de l'outil, et vous branchez vos mails, votre agenda, vos documents." },
+    { name: "L'amplification", text: "Vous cartographiez votre quotidien, puis vos méthodes deviennent des skills que l'IA applique." },
+    { name: "L'autonomie", text: 'Des agents tournent seuls, dans votre style. Vous gardez le jugement.' }
   ];
   function sendStage(host, stage){
     if(host.getAttribute('data-stage') === String(stage)) return;
@@ -1430,7 +1431,7 @@ Votre nom</textarea>
     sendStage(heroViz, stage);
     legendBtns.forEach(function(b, j){ b.setAttribute('aria-pressed', j === stage - 1 ? 'true' : 'false'); });
     var st = STAGES[stage - 1];
-    legendText.innerHTML = '<b>' + st.week + '</b> · ' + st.text;
+    legendText.innerHTML = '<b>' + st.name + '</b> · ' + st.text;
   }
   legendBtns.forEach(function(b){
     b.addEventListener('click', function(){
@@ -1544,7 +1545,7 @@ Votre nom</textarea>
   function setStep(idx){
     var stage = parseInt(steps[idx].getAttribute('data-stage'), 10);
     steps.forEach(function(s, j){ s.classList.toggle('is-active', j === idx); });
-    hudStep.textContent = 'Étape ' + stage + ' sur 4 · ' + STAGES[stage - 1].week;
+    hudStep.textContent = 'Étape ' + stage + ' sur 4';
     hudName.textContent = STAGES[stage - 1].name;
     hudSub.textContent = STAGES[stage - 1].text;
     hudBars.forEach(function(b, j){ b.classList.toggle('on', j < stage); });
